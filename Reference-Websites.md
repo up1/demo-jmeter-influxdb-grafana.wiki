@@ -1,0 +1,1 @@
+* https://github.com/up1/sck-online-store
